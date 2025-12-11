@@ -1,0 +1,11 @@
+1. Create github account: DONE
+2. Set up global username and email:
+3.Generate SSH keys :
+4.Initialize your modular folder:  DONE
+5.Mke small commits and push : 
+6.Create a Branch "feature/workflow-update":
+7.Edit workflow.md :
+8. Add gitignore :
+9. Write in notes.md why we dont committ large media files,data dumps,
+   zip/tar archives/ compiled binaries :
+10. Use git log, git diff,
